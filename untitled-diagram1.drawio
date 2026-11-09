@@ -989,8 +989,8 @@
         <mxCell id="QygbloZq7JNYfxtVYpoh-254" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="użytkownik" vertex="1">
           <mxGeometry height="30" width="60" x="-321" y="1810" as="geometry" />
         </mxCell>
-        <mxCell id="QygbloZq7JNYfxtVYpoh-255" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="Dodanie przepisu do jadłospisu" vertex="1">
-          <mxGeometry height="30" width="330" x="-321" y="1740" as="geometry" />
+        <mxCell id="QygbloZq7JNYfxtVYpoh-255" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="Dodanie własnego przepisu do listy przepisów" vertex="1">
+          <mxGeometry height="30" width="381" x="-321" y="1740" as="geometry" />
         </mxCell>
         <mxCell id="QygbloZq7JNYfxtVYpoh-256" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;size=90;" value="" vertex="1">
           <mxGeometry height="1210" width="50" x="-316" y="1840" as="geometry" />
@@ -1162,6 +1162,9 @@
         </mxCell>
         <mxCell id="QygbloZq7JNYfxtVYpoh-295" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;fontColor=#A300CC;strokeColor=#A300CC;" value="" vertex="1">
           <mxGeometry height="429" width="700" x="60" y="2391" as="geometry" />
+        </mxCell>
+        <mxCell id="fKW7d-ecRIQjxRIDPhhG-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Temat&lt;/b&gt;: aplikacja webowa do planowania posiłków i zakupów.&lt;br&gt;&lt;b&gt;&lt;br&gt;Cel&lt;/b&gt;: pomóc użytkownikowi ułożyć jadłospis na tydzień i wygenerować z niego listę potrzebnych składników.&lt;br&gt;&lt;b&gt;&lt;br&gt;Działanie&lt;/b&gt;: użytkownik przegląda przepisy, dodaje własne i umieszcza posiłki w planie tygodniowym.&lt;br&gt;&lt;b&gt;&lt;br&gt;Wartości&lt;/b&gt; &lt;b&gt;odżywcze&lt;/b&gt;: dla własnych przepisów aplikacja oblicza kalorie i makroskładniki na podstawie składników podanych w gramach.&lt;br&gt;&lt;b&gt;&lt;br&gt;Źródła&lt;/b&gt; &lt;b&gt;danych&lt;/b&gt;: przepisy pobieram z TheMealDB, a dane o składnikach odżywczych z USDA FoodData Central.&lt;br&gt;&lt;b&gt;&lt;br&gt;Technologie&lt;/b&gt;: React we frontendzie, Node.js z Express na backendzie i PostgreSQL do przechowywania danych.&lt;br&gt;&lt;br&gt;&lt;b&gt;Przypadek&lt;/b&gt; &lt;b&gt;działania&lt;/b&gt; &lt;b&gt;bez&lt;/b&gt; &lt;b&gt;API&lt;/b&gt;: zapisuję przepisy i dane o składnikach lokalnie, żeby aplikacja mogła korzystać z nich także wtedy, gdy zewnętrzne API nie działa." vertex="1">
+          <mxGeometry height="210" width="1100" x="-830" y="-530" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
